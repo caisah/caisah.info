@@ -20,7 +20,7 @@ You are probably looking for some [blog posts](/blog) or a list of [my projects]
 
 - [Emacs](https://www.gnu.org/software/emacs/) - the greatest editor ever made
 - [Firefox](https://www.mozilla.org/en-US/firefox/new/) - a good browser
-- [iterm2](https://iterm2.com/) - a nice terminal
+- [rex](https://www.superlogical.com/rex) - a terminal multiplexer
 - [raycast](https://www.raycast.com/) - a pleasent launcher
 
 
